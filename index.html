@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Techbir</title>
+<meta name="description" content="Portfolio of Techbir, an aspiring full-stack developer and Computer Science student at FUT Minna.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="bar">
+    <a class="brand" href="#top">Techbir<span>.</span></a>
+    <div class="bar-right">
+      <button class="theme-btn" id="theme-toggle" type="button" aria-label="Switch colour theme">Theme</button>
+    </div>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="status"><span class="dot" aria-hidden="true"></span>Open to internships and collaborations</div>
+          <h1>Techbir<em>.</em></h1>
+          <p class="role">Aspiring full-stack developer and Computer Science student at FUT Minna</p>
+          <p class="lead">I build web applications from the database up, with SQL and PHP on the server and HTML, CSS and JavaScript in the browser. I'm also learning Python, Next.js and C.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">View projects</a>
+            <a class="btn" href="https://github.com/Techbir-07" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+          </div>
+          <div class="meta">
+            <span>Minna, Niger State, NG</span>
+            <span>9.61&deg;N 6.56&deg;E</span>
+            <span id="clock">WAT</span>
+          </div>
+        </div>
+        <div class="code-card">
+          <div class="code-top"><span>techbir.js</span><span>github.com/Techbir-07</span></div>
+          <div class="code-scroll">
+<pre><code><span class="k">const</span> techbir = {
+  role: <span class="s">"Aspiring full-stack developer"</span>,
+  school: <span class="s">"FUT Minna"</span>,
+  level: <span class="s">"300, Computer Science"</span>,
+  frontend: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span>],
+  backend: [<span class="s">"PHP"</span>, <span class="s">"SQL"</span>],
+  learning: [<span class="s">"Next.js"</span>, <span class="s">"Python"</span>, <span class="s">"C"</span>],
+  github: <span class="s">"Techbir-07"</span>,
+  openTo: [<span class="s">"internships"</span>, <span class="s">"collaborations"</span>],
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about-grid">
+        <div>
+          <p class="label">About</p>
+          <h2>Building the whole stack, one project at a time</h2>
+        </div>
+        <div class="about-text">
+          <p>I'm Techbir, an aspiring full-stack developer and a 300 level Computer Science student at the Federal University of Technology, Minna.</p>
+          <p>I like working on every layer of a web application. That means designing the database and writing the server code, then building the interface people actually use, so I can follow a feature from a SQL query all the way to a button on screen.</p>
+          <p>I'm also learning C, Python and Next.js. C in particular is teaching me how memory and the machine really work, which makes me a more careful programmer in every other language.</p>
+          <p>I'm looking for internships, open source work and collaborators where I can keep shipping and learning.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <p class="label">Skills</p>
+      <h2>Tools I work with</h2>
+      <div class="skills">
+        <div class="group">
+          <h3>Frontend</h3>
+          <ul>
+            <li><span class="name">HTML</span><span class="use">Semantic page structure</span></li>
+            <li><span class="name">CSS</span><span class="use">Responsive layouts and styling</span></li>
+            <li><span class="name">JavaScript</span><span class="use">Interactivity and the DOM</span></li>
+            <li><span class="name">Next.js <span class="lvl">Beginner</span></span><span class="use">Learning React apps with routing</span></li>
+          </ul>
+        </div>
+        <div class="group">
+          <h3>Backend and data</h3>
+          <ul>
+            <li><span class="name">Python <span class="lvl">Beginner</span></span><span class="use">Learning scripts and small programs</span></li>
+            <li><span class="name">PHP</span><span class="use">Server-side pages and forms</span></li>
+            <li><span class="name">SQL</span><span class="use">Schemas and queries</span></li>
+          </ul>
+        </div>
+        <div class="group">
+          <h3>Systems</h3>
+          <ul>
+            <li><span class="name">C <span class="lvl">Beginner</span></span><span class="use">Learning memory, pointers and data structures</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <p class="label">Projects</p>
+      <h2>Selected work</h2>
+      <p class="note">More projects will appear here as I finish them. Everything else I've built is on GitHub.</p>
+      <div class="projects">
+        <article class="project">
+          <span class="badge">In progress</span>
+          <h3>Adugbo</h3>
+          <p>A neighbourhood app that gives each residential street in Nigeria one place for notices, help, security alerts, chat and local business. It replaces the scattered WhatsApp groups most streets rely on.</p>
+          <ul class="points">
+            <li>Database row security keeps each street's data separate from every other street.</li>
+            <li>Local businesses pay for ads through Paystack, and each payment is verified twice before an ad goes live.</li>
+            <li>Over 150 automated database checks cover the street wall, chat, polls, passes and ads.</li>
+            <li>Installs on the phone's home screen and sends push alerts.</li>
+          </ul>
+          <div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Supabase</span><span class="tag">Paystack</span><span class="tag">Vercel</span></div>
+          <div class="links"><a href="https://adugbo-delta.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a><span>Source: private repository</span></div>
+        </article>
+      </div>
+      <a class="btn" href="https://github.com/Techbir-07?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories on GitHub</a>
+    </section>
+
+    <section id="education">
+      <p class="label">Education and learning</p>
+      <h2>Where I'm learning</h2>
+      <div class="rows">
+        <div class="row">
+          <div class="when">Currently studying</div>
+          <div>
+            <h3>Federal University of Technology, Minna</h3>
+            <p>Niger State, Nigeria. Computer Science, 300 level.</p>
+          </div>
+        </div>
+      </div>
+      <p class="label sub-label">Communities</p>
+      <div class="rows">
+        <div class="row">
+          <div class="when">Member</div>
+          <div>
+            <h3>Google Developer Group on Campus (GDGoC), FUT Minna</h3>
+            <p>Student developer community on campus.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="when">Member</div>
+          <div>
+            <h3>Microsoft Learn Student Ambassadors (MLSA)</h3>
+            <p>Microsoft's community for student developers and learners.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="when">Member</div>
+          <div>
+            <h3>Notion Hub FUT Minna</h3>
+            <p>Notion community at the Federal University of Technology, Minna.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <p class="label">Contact</p>
+      <h2>Let's build something</h2>
+      <div class="contact-list">
+        <div class="contact-row">
+          <span class="k2">Email</span>
+          <span class="v" id="email-text">olaposizakariyah07@gmail.com</span>
+          <button class="copy" id="copy-email" type="button">Copy</button>
+        </div>
+        <div class="contact-row">
+          <span class="k2">GitHub</span>
+          <a class="v" href="https://github.com/Techbir-07" target="_blank" rel="noopener noreferrer">github.com/Techbir-07</a>
+          <span></span>
+        </div>
+        <div class="contact-row">
+          <span class="k2">LinkedIn</span>
+          <a class="v" href="https://www.linkedin.com/in/habeebullah-zakariyah-16ba28397" target="_blank" rel="noopener noreferrer">linkedin.com/in/habeebullah-zakariyah-16ba28397</a>
+          <span></span>
+        </div>
+        <div class="contact-row">
+          <span class="k2">X</span>
+          <a class="v" href="https://x.com/techbir07" target="_blank" rel="noopener noreferrer">x.com/techbir07</a>
+          <span></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Techbir</span>
+    <span>Minna, Nigeria</span>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
